@@ -1,0 +1,76 @@
+.country-list {
+  padding: 0;
+  background-color: rgb(247, 246, 245);
+  width: 100%;
+  max-width: 300px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.09);
+}
+.country-list { 
+  border: 1px solid #ddd; 
+  border-radius: 4px; 
+  overflow: hidden;  /* Ensures smooth scrolling */
+}
+
+.country-item { 
+  padding: 8px 12px; 
+  border-bottom: 1px solid #eee; 
+  background: white; 
+  display: flex; 
+  align-items: center; 
+  font-size: 14px; 
+}
+
+.country-item:hover { 
+  background: #f5f5f5; 
+}
+
+.country-list p { 
+  text-align: center; 
+  color: #666; 
+  padding: 20px; 
+  margin: 0; 
+}
+.country-list ul {
+  padding: 0;
+  margin: 0;
+}
+.country-list li {
+  list-style-type: none;
+  padding: 0.6em 1em;
+  margin: 0;
+  border-bottom: 1px solid #eee;
+}
+
+.country-list li:hover {
+  background-color: #f0f0f0;
+}
+.country-list li:last-child {
+  border-bottom: none;
+}
+.country-list a {
+  text-decoration: none;
+  color: #333;
+  display: block;
+}
+.country-list a:hover {
+  text-decoration: underline;
+}
+.search-bar {
+  margin-bottom: 0.5em;
+}
+.search-bar input {
+  width: 100%;
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  box-sizing: border-box;
+  max-width: 300px;
+}
+.search-bar input:focus {
+  border-color: #999;
+  outline: none;
+}
+.search-bar input::placeholder {
+  color: #aaa;
+}
